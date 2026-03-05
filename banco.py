@@ -29,5 +29,6 @@ while True:
             case "5":
                 print(" Encerrando o sistema... ")
                 break
+    break
 
 
